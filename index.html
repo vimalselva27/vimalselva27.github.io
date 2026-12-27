@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vimalkumar Selvaraj</title>
 <meta name="description" content="Full-stack engineer and UI architect in Dublin, California. Enterprise AI products, Spreadsheet.com and Progress Rollbase.">
+<link rel="canonical" href="https://vimalselva27.github.io/">
+<meta property="og:url" content="https://vimalselva27.github.io/">
 <meta property="og:title" content="Vimalkumar Selvaraj">
 <meta property="og:description" content="I build the hard parts of web apps. Enterprise AI products, Spreadsheet.com and Rollbase, with videos.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d5c63'/><path d='M8 9l8 15 8-15' fill='none' stroke='%23ffb627' stroke-width='4'/></svg>">
@@ -54,6 +56,7 @@ nav a{text-decoration:none}nav a:hover{text-decoration:underline}
 .vids button{font:500 15px "Schibsted Grotesk",sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
 .vids button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
 .tint{background:var(--tint)}
+.deep{margin-top:clamp(36px,5vw,64px)}.deep h3{font-size:clamp(24px,3vw,30px);line-height:1.15;margin-bottom:12px}
 .jobs{list-style:none;margin:28px 0 0;padding:0}
 .jobs li{display:grid;gap:2px 32px;padding:20px 0;border-top:1px solid var(--line)}
 .jobs time{color:var(--soft)}.jobs p{margin:4px 0 0}#skills p{margin:0}
@@ -102,13 +105,32 @@ nav a{text-decoration:none}nav a:hover{text-decoration:underline}
 <p class="cap"><a href="https://www.youtube.com/@spreadsheetcom">All videos on the Spreadsheet.com channel</a></p></div>
 <ul class="facts">
 <li><b>I replaced the grid</b>The first version used HTML elements for cells and struggled on heavy sheets. I moved it to a canvas engine that scrolled about ten times faster.</li>
-<li><b>Cells you can still click</b>On a canvas there are no elements to click. I rebuilt picklists, ratings, checkboxes, links and attachments with our own hit testing.</li>
-<li><b>Kanban for running projects</b>The same rows, shown as cards on a board. Drag a card to another column and the row in the sheet changes with it.</li>
-<li><b>Gantt and grid in step</b>Two different renderers, one scroll position, and row groups that open and close together.</li>
 <li><b>Editing together</b>Live cursors over WebSockets, and merging when two people changed the same thing.</li>
 <li><b>A faster first load</b>I made the first page load about three times faster by cutting requests we didn't need and putting off work that could wait.</li>
 <li><b>The team</b>I led and mentored four to eight engineers.</li>
 </ul></div>
+<div class="deep">
+<h3>What we built around the grid</h3>
+<ul class="facts cols">
+<li><b>Kanban with drag and drop</b>Every row becomes a card. Drag a card to another stack and that row's value changes in the sheet too. You choose the cover image and which columns each card shows.</li>
+<li><b>Gantt and sheet, scrolling as one</b>The sheet was drawn on canvas and the Gantt chart in SVG, and both updated together as you scrolled, even if you made a row taller. Drag a bar and its dates change in the sheet. Move a task and the ones that depend on it move too.</li>
+<li><b>A visual automation editor</b>You pick a trigger, add conditions that branch, and choose actions like sending a Slack message or creating a row. It points out mistakes before you save, and you can do a test run and read the log. I also worked on the Node.js services behind it.</li>
+<li><b>Cells that hold more than text</b>More than 25 data types, including ratings, dropdowns, people, links to other rows, and files you drop straight into a cell. Rows could be nested too, and children stayed with their parent when you sorted.</li>
+</ul>
+</div>
+<div class="deep" id="canvas">
+<h3>How the canvas grid worked</h3>
+<p>I designed the rendering engine and wrote its core. A canvas is just a picture to the browser, so it's fast, but you have to rebuild everything a normal page gives you for free.</p>
+<ul class="facts cols">
+<li><b>Draw only what you can see</b>The work depends on the size of your screen, not the size of the sheet. A huge sheet costs about the same to scroll as a small one.</li>
+<li><b>Never draw the same thing twice</b>Labels, icons and user chips repeat all over a sheet. Each was drawn once, kept, and stamped wherever it was needed. Text measurements were kept too.</li>
+<li><b>Repaint as little as possible</b>Selection and hover sat on their own layer, so moving the mouse didn't redraw the cells underneath.</li>
+<li><b>Know what was clicked</b>There are no elements on a canvas. From the pointer position, the engine worked out the row, the cell, and the exact star, checkbox or link inside it.</li>
+<li><b>Keep memory steady</b>Objects were reused instead of created on every frame, so scrolling didn't stutter while the browser cleaned up.</li>
+<li><b>Stay sharp and in place</b>Frozen rows and columns, zoom and high-resolution screens all had to line up to the pixel.</li>
+</ul>
+<p class="cap">The small grid at the top of this page uses the first idea, if you want to try it. It was made for this site and isn't Spreadsheet.com code.</p>
+</div>
 </div></section>
 
 <section id="rollbase" class="tint"><div class="in">
@@ -149,7 +171,7 @@ nav a{text-decoration:none}nav a:hover{text-decoration:underline}
 <ul class="jobs">
 <li><time>Dec 2024 to now</time><div><h3>Articul8 AI, Senior UI Architect</h3><p>Dublin, California. Helping build generative AI applications.</p></div></li>
 <li><time>Feb to Dec 2024</time><div><h3>Veeva Systems, Principal Software Engineer</h3><p>Joined when Veeva acquired Spreadsheet.com. Led the frontend work while the product was being integrated.</p></div></li>
-<li><time>2018 to 2024</time><div><h3>Spreadsheet.com, Front End Architect</h3><p>The canvas grid, live collaboration, and Kanban and Gantt views.</p></div></li>
+<li><time>2018 to 2024</time><div><h3>Spreadsheet.com, Front End Architect</h3><p>The canvas grid, the SVG Gantt chart, Kanban boards, automation and live collaboration.</p></div></li>
 <li><time>2012 to 2018</time><div><h3>Progress Software, Senior then Principal Software Engineer</h3><p>Rollbase, full stack: Java, REST integration, card rendering, the workflow designer and the UI revision.</p></div></li>
 <li><time>2009 to 2012</time><div><h3>Tata Consultancy Services, System Engineer</h3><p>Core Java for enterprise customers. I tracked down a production deadlock in session handling and cut the application's memory use.</p></div></li>
 <li><time>2009</time><div><h3>Government College of Technology, Coimbatore</h3><p>Bachelor of Engineering, Computer Science.</p></div></li>
