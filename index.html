@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vimalkumar Selvaraj</title>
+<meta name="description" content="Full-stack engineer and UI architect in Dublin, California. Enterprise AI products, Spreadsheet.com and Progress Rollbase, with videos.">
+<meta property="og:title" content="Vimalkumar Selvaraj">
+<meta property="og:description" content="I build the hard parts of web apps. Enterprise AI products, Spreadsheet.com and Rollbase, with videos.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d5c63'/><path d='M8 9l8 15 8-15' fill='none' stroke='%23ffb627' stroke-width='4'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1718);--ink:light-dark(#12211f,#e8f0ee);--soft:light-dark(#4b5e5c,#a5b8b5);--line:light-dark(#d5dfdd,#2a3c3d);--tint:light-dark(#e6f1f0,#122526);--link:light-dark(#0d5c63,#7fd0d3);--teal:#0d5c63;--gold:#ffb627}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.in{max-width:1200px;margin:auto}
+h1,h2{line-height:1.06;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,52px)}h2{font-size:clamp(30px,4vw,42px)}
+h3{font-size:19px;margin:0 0 4px}
+p{margin:0 0 1em;max-width:66ch}
+a{color:var(--link);text-underline-offset:3px}
+img,video{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.top{background:var(--teal);color:#fff;padding-top:24px}
+.top a{color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-bottom:clamp(32px,5vw,64px)}
+nav a,.links a{display:inline-flex;align-items:center;min-height:44px}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.hero,.two{display:grid;gap:clamp(28px,4vw,56px);grid-template-columns:minmax(0,1fr)}
+.hero p{margin-top:20px;font-size:18px}
+.links{display:flex;flex-wrap:wrap;gap:4px 24px}
+.btn{background:var(--gold);color:#12211f!important;padding:0 20px;border-radius:6px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;min-height:46px}
+.sheet{position:relative;height:400px;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 18px 40px #0005}
+.sheet canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sheet #scroll{position:absolute;inset:0;overflow:hidden;color-scheme:light}
+.sheet.on #scroll{overflow-y:auto}
+.sheet #go{position:absolute;right:16px;bottom:16px;font:700 16px "Schibsted Grotesk",sans-serif;border:0;cursor:pointer}
+.sheet.on #go{display:none}
+.cap{font-size:14px;margin:12px 0 0}.top .cap{color:#d3e6e6;font-size:14px}
+.head{display:grid;gap:20px;margin-bottom:32px}
+.head p:last-child{margin:0}
+.facts{list-style:none;margin:0;padding:0}
+.facts li{padding:14px 0;border-top:1px solid var(--line)}
+.facts b{display:block}
+.player{aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden;position:relative}
+.player iframe,.player button{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0}
+.player button{cursor:pointer;background:none}
+.player img{width:100%;height:100%;object-fit:cover}
+.player span{position:absolute;left:16px;bottom:16px;pointer-events:none}
+.vids{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.vids button{font:500 15px "Schibsted Grotesk",sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+.vids button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.tint{background:var(--tint)}
+.jobs{list-style:none;margin:28px 0 0;padding:0}
+.jobs li{display:grid;gap:2px 32px;padding:20px 0;border-top:1px solid var(--line)}
+.jobs time{color:var(--soft)}.jobs p{margin:4px 0 0}#skills p{margin:0}
+.end{background:var(--teal);color:#fff}.end a{color:#fff}.end a.btn{margin-top:8px}
+@media(min-width:900px){
+.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}
+.head{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end}
+.two{grid-template-columns:minmax(0,7fr) minmax(0,4fr);align-items:start}
+.jobs li{grid-template-columns:200px 1fr}.cols{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+<nav aria-label="Main"><a href="#ai">AI work</a><a href="#spreadsheet">Spreadsheet.com</a><a href="#rollbase">Rollbase</a><a href="#backend">Java and backend</a><a href="#skills">Skills</a><a href="#work">Work history</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<div>
+<h1>Hi, I'm Vimal. I build the hard parts of web apps.</h1>
+<p>I've been doing this for 17 years. I started in Java, spent five years on a low-code platform, then six building a spreadsheet that runs in the browser. These days I work on AI products. I'm best known for front ends, but I work across the whole stack, and I still write code every day.</p>
+<div class="links"><a class="btn" href="#ai">See the work</a><a href="https://www.linkedin.com/in/vimalkumar-selvaraj-6411b778/">LinkedIn</a><a href="https://github.com/vimalselva27">GitHub</a><a href="mailto:svimalbecse@gmail.com">Email</a></div>
+</div>
+<div>
+<div class="sheet" id="sheet"><div id="scroll" tabindex="0" role="img" aria-label="Sample spreadsheet with 500,000 rows, drawn on a canvas"><div id="tall"></div></div><canvas id="cv"></canvas><button id="go" class="btn">Scroll 500,000 rows</button></div>
+<p class="cap" id="stat">Made-up data. This grid is one canvas, and it only draws the rows you can see.</p>
+</div>
+</div>
+</div></header>
+
+<main>
+<section id="ai" class="tint"><div class="in">
+<div class="head"><div><h2>AI products, right now</h2><p class="cap">Senior UI Architect at Articul8 AI, since December 2024</p></div>
+<p>I help build generative AI applications for large companies. My part is the side people use: making AI clear, quick and easy to trust. I keep the details off this page because the work belongs to my employer.</p></div>
+<ul class="facts cols">
+<li><b>Generative AI applications</b>I design and build the interfaces people use to work with AI.</li>
+<li><b>A shared React SDK</b>I built a design system of UI components and a set of React hooks that teams can reuse.</li>
+<li><b>Search and knowledge graphs</b>I work on AI search and on interactive ways to explore connected information.</li>
+<li><b>Architecture and mentoring</b>I guide the technical direction, review code and still write plenty of it.</li>
+</ul>
+</div></section>
+
+<section id="spreadsheet"><div class="in">
+<div class="head"><div><h2>Spreadsheet.com</h2><p class="cap">Front End Architect, 2018 to 2024</p></div>
+<p>A spreadsheet that could also be a Kanban board, a Gantt chart or a small app, with everyone editing at once. I helped build it from the ground up. The service was retired in 2024, so these videos from its YouTube channel are the best way to see it.</p></div>
+<div class="two">
+<div><div class="player" id="player"></div><div class="vids" id="vids"></div>
+<p class="cap"><a href="https://www.youtube.com/@spreadsheetcom">All videos on the Spreadsheet.com channel</a></p></div>
+<ul class="facts">
+<li><b>I replaced the grid</b>The first version used HTML elements for cells and struggled on heavy sheets. I moved it to a canvas engine that scrolled about ten times faster.</li>
+<li><b>Cells you can still click</b>On a canvas there are no elements to click. I rebuilt picklists, ratings, checkboxes, links and attachments with our own hit testing.</li>
+<li><b>Kanban for running projects</b>The same rows, shown as cards on a board. Drag a card to another column and the row in the sheet changes with it.</li>
+<li><b>Gantt and grid in step</b>Two different renderers, one scroll position, and row groups that open and close together.</li>
+<li><b>Editing together</b>Live cursors over WebSockets, and merging when two people changed the same thing.</li>
+<li><b>A faster first load</b>I made the first page load about three times faster by cutting requests we didn't need and putting off work that could wait.</li>
+<li><b>The team</b>I led and mentored four to eight engineers.</li>
+</ul></div>
+</div></section>
+
+<section id="rollbase" class="tint"><div class="in">
+<div class="head"><div><h2>Rollbase at Progress Software</h2><p class="cap">Principal Software Engineer, 2012 to 2018</p></div>
+<p>Rollbase let people build business apps in the browser by pointing and clicking. I spent more than five years on it, working in Java on the platform and JavaScript in the browser.</p></div>
+<div class="two">
+<div><div class="player" id="rb"></div><p class="cap">Rollbase 5.0 visual workflow introduction, posted on YouTube by Ajay Sharma.</p></div>
+<ul class="facts">
+<li><b>Visual workflow designer</b>I worked on the designer in this video. You draw a process as a flowchart of statuses and actions. <a href="https://www.progress.com/blogs/how-to-use-the-rollbase-graphical-workflow-designer">Progress wrote about it here.</a></li>
+<li><b>The UI revision</b>I worked on refreshing the product's interface, including navigation and the shared components that customers' apps were built from.</li>
+<li><b>Helping customers</b>I wrote sample apps, answered questions on the forum and helped teams get unstuck.</li>
+</ul></div>
+</div></section>
+
+<section id="backend"><div class="in">
+<div class="head"><div><h2>Java and the backend</h2><p class="cap">The half you don't see in the videos</p></div>
+<p>I started on the server, and I still like knowing what happens after the click. I worked in Java from 2009 to 2018, first at Tata Consultancy Services and then at Progress. Since then I've built services in Node.js and worked with Python.</p></div>
+<ul class="facts cols">
+<li><b>A deadlock in production</b>At TCS, a Java application kept locking up. I traced it to how threads were synchronized around user sessions, and fixed it.</li>
+<li><b>Less memory, same work</b>I also tuned that Java software so it ran in less memory.</li>
+<li><b>Java on a low-code platform</b>At Progress I worked full stack on Rollbase, in Java on the platform and JavaScript in the browser, from design through testing.</li>
+<li><b>Services behind the spreadsheet</b>At Spreadsheet.com I built Node.js and Express services, REST APIs and MongoDB integrations that ran people's automated workflows.</li>
+</ul></div></section>
+
+<section id="skills" class="tint"><div class="in">
+<h2>What I work with</h2>
+<ul class="jobs">
+<li><h3>Frontend</h3><p>React, custom hooks, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Zustand, TanStack Query, Vite</p></li>
+<li><h3>Backend</h3><p>Java, Java EE, Node.js, Express, Python, FastAPI, REST APIs, GraphQL, WebSockets, server-sent events</p></li>
+<li><h3>Graphics and speed</h3><p>Canvas, WebGL, Three.js, SVG, D3.js, Web Workers, rendering performance</p></li>
+<li><h3>Data and messaging</h3><p>PostgreSQL, MongoDB, RabbitMQ</p></li>
+<li><h3>Cloud and deployment</h3><p>AWS (EC2, S3, CloudFront, CloudWatch, load balancing), Docker, Docker Compose, CI pipelines</p></li>
+<li><h3>AI</h3><p>LLM agents, tool calling, MCP, generative UI, RAG, embeddings and vector search, structured output, streaming</p></li>
+<li><h3>How I work</h3><p>Full-stack and frontend architecture, design systems, component SDKs, accessibility, code review, mentoring</p></li>
+</ul></div></section>
+
+<section id="work"><div class="in">
+<h2>Work history</h2>
+<ul class="jobs">
+<li><time>Dec 2024 to now</time><div><h3>Articul8 AI, Senior UI Architect</h3><p>Dublin, California. Helping build generative AI applications.</p></div></li>
+<li><time>Feb to Dec 2024</time><div><h3>Veeva Systems, Principal Software Engineer</h3><p>Joined when Veeva acquired Spreadsheet.com. Led the frontend work while the product was being integrated.</p></div></li>
+<li><time>2018 to 2024</time><div><h3>Spreadsheet.com, Front End Architect</h3><p>The canvas grid, live collaboration, and Kanban and Gantt views.</p></div></li>
+<li><time>2012 to 2018</time><div><h3>Progress Software, Principal Software Engineer</h3><p>Rollbase: Java, the workflow designer and the UI revision.</p></div></li>
+<li><time>2009 to 2012</time><div><h3>Tata Consultancy Services, System Engineer</h3><p>Core Java for enterprise customers. I tracked down a production deadlock in session handling and cut the application's memory use.</p></div></li>
+<li><time>2009</time><div><h3>Government College of Technology, Coimbatore</h3><p>Bachelor of Engineering, Computer Science.</p></div></li>
+</ul></div></section>
+</main>
+
+<footer class="end" id="contact"><div class="in"><h2>Want to talk?</h2>
+<p style="margin-top:16px">I'm in Dublin, California. Email is the quickest way to reach me, and I'm happy to walk you through any of this.</p>
+<div class="links"><a class="btn" href="mailto:svimalbecse@gmail.com">svimalbecse@gmail.com</a><a href="https://www.linkedin.com/in/vimalkumar-selvaraj-6411b778/">LinkedIn</a><a href="https://github.com/vimalselva27">GitHub</a></div></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+// YouTube loads only after a click
+function player(box,id,title,play){box.innerHTML=play?`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${title}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:`<button aria-label="Play: ${title}"><img src="img/${id}.jpg" alt=""><span class="btn">Play video</span></button>`;
+  if(!play)box.firstChild.onclick=()=>player(box,id,title,true)}
+const vids=[['DAMBKr7Pgog','Full overview'],['AQKiZ2Bisi4','Gantt'],['RnJhwN2tMnU','Kanban'],['u5tfkhbqjlM','Data types'],['CK9ENTAKlEY','Row hierarchies'],['P7i_GvGP2Gw','Automations']];
+$('vids').innerHTML=vids.map(([,t],i)=>`<button aria-pressed="${!i}">${t}</button>`).join('');
+[...$('vids').children].forEach((b,i,all)=>b.onclick=()=>{all.forEach(x=>x.setAttribute('aria-pressed',x===b));player($('player'),...vids[i],true)});
+player($('player'),...vids[0]);player($('rb'),'uH807Q-Juks','Rollbase 5.0 visual workflow introduction');
+
+// The grid: native scrolling, one canvas, only visible rows are painted
+const N=500000,H=32,HEAD=34,box=$('sheet'),sc=$('scroll'),cv=$('cv'),g=cv.getContext('2d');
+const tasks=['Fix login redirect','Plan spring launch','Review contract','Import price list','Call the supplier','Update the forecast','Write release notes','Test on old phones','Clean up old rows','Book the venue'];
+const states=[['Done','#cdeae4','#0b4a44'],['In progress','#ffe6b3','#6b4300'],['Blocked','#ffd3cb','#7d1d0c'],['Not started','#e4e9e8','#3c4b49']];
+const rnd=(r,k)=>{let x=Math.imul(r+1,2654435761)^Math.imul(k+7,1597334677);x^=x>>>15;x=Math.imul(x,2246822519);return((x^x>>>13)>>>0)/4294967296};
+let hover=-1,sel=[3,1],W=0,h=0,cols=[],dirty=false;
+$('tall').style.height=N*H+HEAD+'px';
+function size(){W=box.clientWidth;h=box.clientHeight;const d=devicePixelRatio||1;cv.width=W*d;cv.height=h*d;g.setTransform(d,0,0,d,0,0);
+  const n=66,small=W<480,a=small?[.52,.48]:[.36,.24,.2,.2];let x=n;cols=[['',0,n]];['Task','Status','Progress','Rating'].slice(0,a.length).forEach((t,i)=>{const w=(W-n)*a[i];cols.push([t,x,w]);x+=w});draw()}
+function star(x,y,r){g.beginPath();for(let i=0;i<10;i++){const a=i*Math.PI/5-Math.PI/2,q=i%2?r*.45:r;g.lineTo(x+q*Math.cos(a),y+q*Math.sin(a))}g.fill()}
+function draw(){dirty=false;const top=sc.scrollTop,a=Math.floor(top/H),b=Math.min(N,Math.ceil((top+h-HEAD)/H));
+  g.fillStyle='#fff';g.fillRect(0,0,W,h);g.textBaseline='middle';
+  for(let r=a;r<b;r++){const y=HEAD+r*H-top,m=y+H/2;
+    if(r===hover){g.fillStyle='#eef6f5';g.fillRect(0,y,W,H)}
+    g.font='13px "Schibsted Grotesk",sans-serif';g.fillStyle='#5d6f6d';g.textAlign='right';g.fillText((r+1).toLocaleString('en-US'),58,m);g.textAlign='left';
+    const s=states[rnd(r,2)*4|0],done=s[0]==='Done'?1:s[0]==='Not started'?0:.1+rnd(r,3)*.8;
+    g.fillStyle='#12211f';g.font='14px "Schibsted Grotesk",sans-serif';g.save();g.beginPath();g.rect(cols[1][1],y,cols[1][2]-6,H);g.clip();g.fillText(tasks[rnd(r,1)*10|0],cols[1][1]+10,m);g.restore();
+    const tw=g.measureText(s[0]).width;g.fillStyle=s[1];g.beginPath();g.roundRect(cols[2][1]+8,m-11,tw+16,22,4);g.fill();g.fillStyle=s[2];g.fillText(s[0],cols[2][1]+16,m);
+    if(cols[4]){const x=cols[3][1]+10,w=cols[3][2]-20;g.fillStyle='#e4e9e8';g.fillRect(x,m-4,w,8);g.fillStyle='#0d5c63';g.fillRect(x,m-4,w*done,8);
+      const k=1+rnd(r,4)*5|0;for(let i=0;i<5;i++){g.fillStyle=i<k?'#ffb627':'#e4e9e8';star(cols[4][1]+16+i*16,m,7)}}
+    g.fillStyle='#e1e8e7';g.fillRect(0,y+H-1,W,1)}
+  const [sr,scn]=sel,sy=HEAD+sr*H-top;if(cols[scn]&&sy>-H&&sy<h){g.strokeStyle='#0d5c63';g.lineWidth=2;g.strokeRect(cols[scn][1]+1,sy,cols[scn][2]-2,H-1)}
+  g.fillStyle='#e6f1f0';g.fillRect(0,0,W,HEAD);g.fillStyle='#12211f';g.font='700 13px "Schibsted Grotesk",sans-serif';
+  for(const [t,x] of cols){g.fillText(t,x+10,HEAD/2);if(x){g.fillStyle='#d5dfdd';g.fillRect(x,0,1,h);g.fillStyle='#12211f'}}
+  if(box.classList.contains('on'))$('stat').textContent=`Made-up data. Showing rows ${(a+1).toLocaleString('en-US')} to ${b.toLocaleString('en-US')}. Only those ${b-a} are drawn.`}
+const ask=()=>{if(!dirty){dirty=true;requestAnimationFrame(draw)}};
+const at=e=>{const q=box.getBoundingClientRect();return[Math.floor((e.clientY-q.top-HEAD+sc.scrollTop)/H),cols.findIndex(c=>e.clientX-q.left<c[1]+c[2])]};
+const on=v=>box.classList.toggle('on',v);
+sc.onscroll=ask;
+sc.onpointermove=e=>{hover=at(e)[0];ask()};
+sc.onpointerleave=()=>{hover=-1;ask()};
+sc.onclick=e=>{const p=at(e);if(p[1]>0&&p[0]>=0)sel=p;ask()};
+$('go').onclick=()=>{on(true);sc.focus();sc.scrollTop+=H*(matchMedia('(prefers-reduced-motion:reduce)').matches?1:240)};
+box.onmouseleave=()=>on(false); // hand the wheel back to the page
+document.addEventListener('pointerdown',e=>{if(!box.contains(e.target))on(false)});
+const ro=new ResizeObserver(size);ro.observe(box);document.fonts?.ready.then(draw);
+}
+</script>
+</body>
+</html>
