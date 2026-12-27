@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vimalkumar Selvaraj</title>
-<meta name="description" content="Full-stack engineer and UI architect in Dublin, California. Enterprise AI products, Spreadsheet.com and Progress Rollbase, with videos.">
+<meta name="description" content="Full-stack engineer and UI architect in Dublin, California. Enterprise AI products, Spreadsheet.com and Progress Rollbase.">
 <meta property="og:title" content="Vimalkumar Selvaraj">
 <meta property="og:description" content="I build the hard parts of web apps. Enterprise AI products, Spreadsheet.com and Rollbase, with videos.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d5c63'/><path d='M8 9l8 15 8-15' fill='none' stroke='%23ffb627' stroke-width='4'/></svg>">
@@ -114,13 +114,11 @@ nav a{text-decoration:none}nav a:hover{text-decoration:underline}
 <section id="rollbase" class="tint"><div class="in">
 <div class="head"><div><h2>Rollbase at Progress Software</h2><p class="cap">Principal Software Engineer, 2012 to 2018</p></div>
 <p>Rollbase let people build business apps in the browser by pointing and clicking. I spent more than five years on it, working in Java on the platform and JavaScript in the browser.</p></div>
-<div class="two">
-<div><div class="player" id="rb"></div><p class="cap">Rollbase 5.0 visual workflow introduction, posted on YouTube by Ajay Sharma.</p></div>
-<ul class="facts">
-<li><b>Visual workflow designer</b>I worked on the designer in this video. You draw a process as a flowchart of statuses and actions. <a href="https://www.progress.com/blogs/how-to-use-the-rollbase-graphical-workflow-designer">Progress wrote about it here.</a></li>
+<ul class="facts cols">
+<li><b>Visual workflow designer</b>I worked on the visual designer, where you draw a process as a flowchart of statuses and actions. <a href="https://www.progress.com/blogs/how-to-use-the-rollbase-graphical-workflow-designer">Progress wrote about it here.</a></li>
 <li><b>The UI revision</b>I worked on refreshing the product's interface, including navigation and the shared components that customers' apps were built from.</li>
 <li><b>Helping customers</b>I wrote sample apps, answered questions on the forum and helped teams get unstuck.</li>
-</ul></div>
+</ul>
 </div></section>
 
 <section id="backend"><div class="in">
@@ -170,7 +168,7 @@ function player(box,id,title,play){box.innerHTML=play?`<iframe src="https://www.
 const vids=[['DAMBKr7Pgog','Full overview'],['AQKiZ2Bisi4','Gantt'],['RnJhwN2tMnU','Kanban'],['u5tfkhbqjlM','Data types'],['CK9ENTAKlEY','Row hierarchies'],['P7i_GvGP2Gw','Automations']];
 $('vids').innerHTML=vids.map(([,t],i)=>`<button aria-pressed="${!i}">${t}</button>`).join('');
 [...$('vids').children].forEach((b,i,all)=>b.onclick=()=>{all.forEach(x=>x.setAttribute('aria-pressed',x===b));player($('player'),...vids[i],true)});
-player($('player'),...vids[0]);player($('rb'),'uH807Q-Juks','Rollbase 5.0 visual workflow introduction');
+player($('player'),...vids[0]);
 
 // The grid: native scrolling, one canvas, only visible rows are painted
 const N=500000,H=32,HEAD=34,box=$('sheet'),sc=$('scroll'),cv=$('cv'),g=cv.getContext('2d');
